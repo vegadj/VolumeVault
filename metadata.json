@@ -1,0 +1,5 @@
+{
+  "name": "VolumeVault",
+  "description": "A macOS-inspired volume indexing and duplicate management tool with fast hashing and offline metadata storage.",
+  "requestFramePermissions": []
+}
